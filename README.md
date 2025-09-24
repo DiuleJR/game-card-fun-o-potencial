@@ -1,0 +1,1 @@
+# game-card-fun-o-potencial
